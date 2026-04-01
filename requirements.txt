@@ -1,0 +1,8 @@
+streamlit
+pandas
+sqlalchemy
+mysql-connector-python
+google-generativeai
+python-dotenv
+matplotlib
+seaborn
